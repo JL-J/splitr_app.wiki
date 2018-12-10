@@ -1,3 +1,4 @@
 - 90% test coverage
 - Everyone understands every line of code
-- Stand-up and retro everyday 
+- Stand-up and retros everyday 
+- Complete first sprint by Wednesday
