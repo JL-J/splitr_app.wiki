@@ -1,1 +1,3 @@
-Welcome to the splitr_app wiki!
+- 90% test coverage
+- Everyone understands every line of code
+- Stand-up and retro everyday 
