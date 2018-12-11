@@ -4,6 +4,9 @@ Takeaway point: There's no consensus on best practise currently, but below are t
 * https://medium.com/the-react-native-log/organizing-a-react-native-project-9514dfadaa0
 * https://github.com/asimolmez/react-native-folder-structure
 
+**Testing in Jest**
+
+If adding unit tests to a test suite, the previous snapshot will probably now be out of date. To run the tests and update the content of the snapshot run `npm test -- -u`
 
 **KeyboardAvoidingView**
 
