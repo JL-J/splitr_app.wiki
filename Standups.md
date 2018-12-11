@@ -6,4 +6,3 @@ Issues we want to deal with today:
 Follow up from retro:
 - Discussed what we learned from our own research yesterday
 * Concerned with Expo; will eject from beginning?
-* 
